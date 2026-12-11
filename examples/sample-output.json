@@ -1,0 +1,164 @@
+{
+  "generatedAt": "2026-12-09T11:53:00.419Z",
+  "base": "https://plucklive.com",
+  "calls": {
+    "url-markdown": {
+      "path": "/api/v1/url-markdown?url=https%3A%2F%2Fplucklive.com%2Ffor%2Fskincare",
+      "status": 200,
+      "data": {
+        "url": "https://plucklive.com/for/skincare",
+        "title": "Pluck for Skincare & Serums | Interactive AI TikTok Shop Host",
+        "description": "24/7 AI video hosts that answer skincare ingredient questions live. Paste any Shopify or TikTok Shop URL to launch a grounded AI voice host and export 9:16 TikTok MP4 videos.",
+        "canonical": "https://plucklive.com/for/skincare",
+        "price": null,
+        "currency": null,
+        "headings": [
+          "# 24/7 AI video hosts that answer skincare ingredient questions live",
+          "## Top shopper questions answered live for Skincare & Serums",
+          "## Explore other ecommerce verticals"
+        ],
+        "markdown": "Pluck for Skincare & Serums \n \n# 24/7 AI video hosts that answer skincare ingredient questions live\n\n \nPaste any Shopify or TikTok Shop product link. Pluck reads your verified specs, voices a 24/7 interactive AI host with Gemini 3.8 TTS, exports a ready-to-post 9:16 TikTok MP4 video, and gives you a one-line store embed. \n\n \n\n Launch Pro Host ($5 once) \n Start Free in Studio \n Watch Live Demo \n \n\n \n\n \n## Top shopper questions answered live for Skincare & Serums\n\n \nEvery reply stays strictly locked to your real price, stock, and product sheet. \n \n\n Show texture on skin \n Safe for sensitive skin? Active percentage? Morning or night routine? \n \n \n\n \n\n \n## Explore other ecommerce verticals\n\n \n Supplements & Nutrition Specialty Coffee & Gear Matcha & Ceremonial Tea Beauty & Cosmetics Pet Care & Treats Kitchenware & Cookware Fitness & Recovery Gear Jewelry & Everyday Gold",
+        "links": [
+          {
+            "text": "Launch Pro Host ($5 once)",
+            "href": "https://plucklive.com/api/billing/instant?plan=pass"
+          },
+          {
+            "text": "Start Free in Studio",
+            "href": "https://plucklive.com/studio"
+          },
+          {
+            "text": "Watch Live Demo",
+            "href": "https://plucklive.com/"
+          },
+          {
+            "text": "Supplements & Nutrition",
+            "href": "https://plucklive.com/for/supplements"
+          },
+          {
+            "text": "Specialty Coffee & Gear",
+            "href": "https://plucklive.com/for/coffee"
+          },
+          {
+            "text": "Matcha & Ceremonial Tea",
+            "href": "https://plucklive.com/for/matcha"
+          },
+          {
+            "text": "Beauty & Cosmetics",
+            "href": "https://plucklive.com/for/beauty"
+          },
+          {
+            "text": "Pet Care & Treats",
+            "href": "https://plucklive.com/for/pet-care"
+          },
+          {
+            "text": "Kitchenware & Cookware",
+            "href": "https://plucklive.com/for/kitchenware"
+          },
+          {
+            "text": "Fitness & Recovery Gear",
+            "href": "https://plucklive.com/for/fitness-gear"
+          },
+          {
+            "text": "Jewelry & Everyday Gold",
+            "href": "https://plucklive.com/for/jewelry"
+          }
+        ],
+        "jsonLdTypes": [
+          "SoftwareApplication",
+          "Offer",
+          "FAQPage",
+          "Question",
+          "Answer"
+        ],
+        "wordCount": 136,
+        "latencyMs": 43
+      }
+    },
+    "domain-intel": {
+      "path": "/api/v1/domain-intel?domain=plucklive.com",
+      "status": 200,
+      "data": {
+        "domain": "plucklive.com",
+        "httpsReachable": true,
+        "httpStatus": 200,
+        "finalUrl": "https://plucklive.com/",
+        "serverHeader": "Vercel",
+        "poweredBy": null,
+        "dnsProvider": "1-you.njalla.no",
+        "aRecords": [
+          "76.76.21.21"
+        ],
+        "mxRecords": [
+          "mail.plucklive.com"
+        ],
+        "nsRecords": [
+          "1-you.njalla.no",
+          "2-can.njalla.in",
+          "3-get.njalla.fo"
+        ],
+        "hasSpf": false,
+        "spfRecord": null,
+        "hasDmarc": false,
+        "dmarcRecord": null,
+        "securityScore": 50,
+        "latencyMs": 42
+      }
+    },
+    "github-repo": {
+      "path": "/api/v1/github-repo?repo=honojs/hono",
+      "status": 200,
+      "data": {
+        "repo": "honojs/hono",
+        "url": "https://github.com/honojs/hono",
+        "description": "Web framework built on Web Standards",
+        "homepage": "https://hono.dev",
+        "language": "TypeScript",
+        "license": "MIT",
+        "stars": 33476,
+        "forks": 1558,
+        "openIssues": 387,
+        "watchers": 114,
+        "archived": false,
+        "topics": [
+          "aws-lambda",
+          "bun",
+          "cloudflare",
+          "cloudflare-workers",
+          "deno",
+          "npm",
+          "router",
+          "typescript",
+          "web-framework"
+        ],
+        "defaultBranch": "main",
+        "pushedAt": "2026-12-08T02:38:43Z",
+        "createdAt": "2021-12-14T20:05:30Z",
+        "latestRelease": {
+          "tag": "v5.0.0",
+          "name": "v5.0.0",
+          "publishedAt": "2026-12-08T02:22:51Z",
+          "url": "https://github.com/honojs/hono/releases/tag/v5.0.0"
+        },
+        "readmeExcerpt": "<div align=\"center\"> <a href=\"https://hono.dev\"> <img src=\"https://raw.githubusercontent.com/honojs/hono/main/docs/images/hono-title.png\" width=\"500\" height=\"auto\" alt=\"Hono\"/> </a> </div> <hr /> [![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/honojs/hono/ci.yml?branch=main)](https://github.com/honojs/hono/actions) [![GitHub](https://img.shields.io/github/license/honojs/hono)](https://github.com/honojs/hono/blob/main/LICENSE) [![npm](https://img.shields.io/npm/v/hono)](https://www.npmjs.com/package/hono) [![npm](https://img.shields.io/npm/dm/hono)](https://www.npmjs.com/package/hono) [![JSR](https://jsr.io/badges/@hono/hono)](https://jsr.io/@hono/hono) [![Bundle Size](https://img.shields.io/bundlephobia/min/hono)](https://bundlephobia.com/result?p=hono) [![Bundle Size](https://img.shields.io/bundlephobia/minzip/hono)](https://bundlephobia.com/result?p=hon",
+        "latencyMs": 29
+      }
+    },
+    "score-hook": {
+      "path": "/api/v1/score-hook?hook=Stop%20buying%20bitter%20matcha&product=Uji%20Matcha",
+      "status": 200,
+      "data": {
+        "score": 1.77,
+        "verdict": "strong",
+        "probabilities": {
+          "0": 0.07549229369739817,
+          "1": 0.28322590401286807,
+          "2": 0.440901806064653,
+          "3": 0.20037999622508076
+        },
+        "engine": "gemini-decision-1",
+        "latencyMs": 361
+      }
+    }
+  }
+}
